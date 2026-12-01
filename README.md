@@ -25,3 +25,5 @@ Wanneer de wolf in een blender onderaan valt, wordt de beurt afgesloten.
 <br>Wekelijkse voortgang en reflectie<br>
 <br>Hier noteer je wekelijks wat je hebt gemaakt, hoe je het hebt aangepakt en wat je hebt geleerd.
 Vermeld ook kort welke theorie of technieken uit de les je hebt toegepast.<br>
+
+<img width="1152" height="720" alt="Naamloos" src="https://github.com/user-attachments/assets/cdc4393f-529e-4f13-9e07-ea51e616fc48" />
